@@ -39,8 +39,8 @@ export default function Hero({ heroImage }: HeroProps) {
               Há 20 anos oferecendo atendimento personalizado em Caçapava do Sul e região.
             </p>
 
-            {/* Action Buttons */}
-            <div className="flex flex-wrap items-center gap-4 mb-8">
+            {/* Action Button */}
+            <div className="flex items-center mb-8">
               <a
                 href={SITE_INFO.whatsappUrl}
                 target="_blank"
@@ -48,13 +48,6 @@ export default function Hero({ heroImage }: HeroProps) {
                 className="bg-[#B89A5E] hover:bg-[#a3864f] text-white text-sm font-medium px-6 py-3.5 rounded-full shadow-xs hover:shadow-md transition-all duration-200 text-center"
               >
                 Agendar atendimento
-              </a>
-
-              <a
-                href="#portfolio"
-                className="border border-[#312A25]/20 hover:border-[#B89A5E] text-[#312A25] hover:text-[#B89A5E] text-sm font-medium px-6 py-3.5 rounded-full transition-all duration-200 text-center"
-              >
-                Conhecer o trabalho
               </a>
             </div>
 
